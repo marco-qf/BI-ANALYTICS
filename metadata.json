@@ -1,0 +1,6 @@
+{
+  "name": "Dashboard de Gestión de Insumos",
+  "description": "Dashboard interactivo para la gestión y análisis comercial de ventas de insumos tecnológicos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
